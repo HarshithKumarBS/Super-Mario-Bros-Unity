@@ -81,22 +81,39 @@ A recreation of the classic **Super Mario Bros** game built in **Unity 2D** usin
 
 Assets/
 |
+
 ├── Scripts/
+
 │ ├── Player/
+
 │ ├── Enemies/
+
 │ ├── PowerUps/
+
 │ ├── UI/
+
 │ ├── Audio/
+
 │ └── Managers/
+
 │
+
 ├── Sprites/
+
 ├── Audio/
+
 │ ├── Music/
+
 │ └── SFX/
+
 │
+
 ├── Prefabs/
+
 ├── Scenes/
+
 └── Fonts/
+
 
 ---
 
@@ -231,3 +248,7 @@ This project is intended for educational and portfolio purposes only.
 
 Nintendo owns all rights to the original Super Mario Bros franchise and assets.
 This project is an independent recreation for learning purposes.
+
+
+## Note
+I have also uploaded the 1-1 map grid for references 
